@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הצטרפות לאתר - שם הסלון</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <header class="site-header">
+         <nav>
+           
+            <ul>
+                <li><a href="index.html">דף הבית</a></li>
+             <li class="dropdown">
+             <a href="galery.html" class="dropbtn">גלריית פאות</a>
+             <div class="dropdown-content">
+             <a href="galery.html#short">פאה קצרה</a>
+             <a href="galery.html#lace">פאת לייס</a>
+             <a href="galery.html#regular">פאה רגילה</a>
+        </div>
+    </li>
+
+                <li><a href="prodacs.html">מוצרים נלווים</a></li>
+                <li><a href="counact us.html">הצטרפות לאתר</a></li>
+                <li><a href="abuot.html">אודותינו</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact" class="contact-section">
+            <h3>צרי איתנו קשר עכשיו!</h3>
+            <form>
+                <input type="text" id="name" name="name"
+                         placeholder="שם מלא"
+                         pattern="[a-zA-Z\u05D0-\u05EA]+\s+[a-zA-Z\u05D0-\u05EA]+"
+                         title="אנא הזן שם מלא המורכב משתי מילים לפחות (אותיות באנגלית או עברית)"
+                         required>
+                 <input type="email" id="email" name="email"
+                         placeholder="כתובת אימייל "
+                         pattern="[a-zA-Z0-9.]+@gmail\.com"
+                         title="אנא הזן כתובת אימייל חוקית באנגלית שמסתיימת ב-@gmail.com"
+                         autocomplete="email"
+                         required>
+                     
+                <input type="tel" id="phone" name="phone"
+                           minlength="10" maxlength="10"
+                           pattern="[0-9]{10}"
+                           placeholder="מספר טלפון"
+                           title="אנא הזן מספר טלפון בן 10 ספרות בלבד"
+                           required
+                        required>
+                <textarea placeholder="איך נוכל לעזור?"></textarea>
+                <button type="submit">שלח</button>
+            </form>
+        </section>
+    </main>
+
+ <footer>
+        <p>&copy; EFRATWIGS סלון פאות בוטיק</p>
+    </footer>
+
+</body>
+</html>
